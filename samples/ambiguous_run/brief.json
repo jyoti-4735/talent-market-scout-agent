@@ -1,0 +1,48 @@
+{
+  "role": "Engineer",
+  "location": "Texas",
+  "summary": "The talent market for engineers in Texas features robust hiring activity with 49 total active postings analyzed. Compensation is competitive, supported by a 100 percent salary disclosure rate across all analyzed roles.",
+  "insights": [
+    {
+      "finding": "There are 49 active postings for engineering roles in Texas, indicating strong overall demand.",
+      "confidence": "High",
+      "supporting_postings": 49
+    },
+    {
+      "finding": "Salary data is fully transparent with 49 disclosed salaries, showing a median of $154,484.23 per year.",
+      "confidence": "High",
+      "supporting_postings": 49
+    },
+    {
+      "finding": "Artificial Intelligence is the most frequently requested skill, appearing in 18 postings.",
+      "confidence": "High",
+      "supporting_postings": 18
+    },
+    {
+      "finding": "Software Engineering is a key competency cited across 11 postings.",
+      "confidence": "High",
+      "supporting_postings": 11
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Senior Software Engineer",
+    "salary_band": "$126,726.27 - $188,590.65 / year",
+    "top_skills": [
+      "Artificial Intelligence",
+      "Software Engineering",
+      "Cloud Computing",
+      "Search"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Steady posting volumes and specialized skill demands like AI create a competitive hiring environment.",
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+      "Which city or region in Texas is the position located in?"
+    ],
+    "user_answers": "Senior Software Engineer in Austin, Texas, full-time",
+    "postings_analysed": 49,
+    "assumptions": []
+  }
+}

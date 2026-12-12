@@ -1,0 +1,47 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The Bangalore talent market for Data Analysts shows very high demand with 97 total postings, led by top employers such as Eurofins GSC IT DC and Amazon. Compensation data is limited with only 8 disclosed salaries, resulting in a low confidence pay insight.",
+  "insights": [
+    {
+      "finding": "Strong market demand with 97 total postings and 40 postings added in the recent 7 days.",
+      "confidence": "High",
+      "supporting_postings": 97
+    },
+    {
+      "finding": "Top employers include Eurofins GSC IT DC and Amazon, each contributing 7 postings.",
+      "confidence": "High",
+      "supporting_postings": 14
+    },
+    {
+      "finding": "Artificial Intelligence is the leading required skill appearing across 14 postings.",
+      "confidence": "Medium",
+      "supporting_postings": 14
+    },
+    {
+      "finding": "Disclosed salaries show a median of ₹14,25,000 per year, though based on a limited sample of 8 disclosed salaries.",
+      "confidence": "Low",
+      "supporting_postings": 8
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "₹11,00,000 - ₹16,75,000 / year",
+    "top_skills": [
+      "Artificial Intelligence",
+      "Data Analytics",
+      "Business Intelligence",
+      "Data Engineering",
+      "Python",
+      "SQL"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "High posting volume across multiple major employers makes talent acquisition competitive.",
+  "run_notes": {
+    "questions_asked": [],
+    "user_answers": null,
+    "postings_analysed": 97,
+    "assumptions": []
+  }
+}
